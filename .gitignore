@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+
+# MkDocs output
+site/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.coverage
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Editor
+*.swp
+*.swo
+*~
+
+# BYOBrain — per-repo config (generated, contains local paths)
+BRAIN.md
+CLAUDE.md
+GEMINI.md
+.agent_state
+brain/
